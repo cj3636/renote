@@ -1,11 +1,10 @@
 # Core ignores
-vendor/                  # Composer dependencies
-node_modules/            # (if you add any frontend build tooling)
-
-/.env                     # Environment variables, secrets
-config.php                # DB/Redis config with credentials
-*.ini                     # Local config files
-*.log                     # Logs
+vendor/
+node_modules/
+.env
+config.php
+*.ini
+*.log
 *.pid
 *.sock
 *.swp
@@ -42,6 +41,6 @@ desktop.ini
 
 # Optional: ignore all secrets & SSL
 ssl/*
-!ssl/.gitkeep            # keep a placeholder
+!ssl/.gitkeep
 
 ROADMAP.md
